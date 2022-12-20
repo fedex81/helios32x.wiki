@@ -1,4 +1,4 @@
-Notes and quirks
+# Notes and quirks
 
 ## Ecco demo
 

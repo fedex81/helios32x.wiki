@@ -12,3 +12,11 @@ Possible sync issue: due to timing with COMM ports the SH2 reset needs to actual
 MASTER unexpected reg write, addr: 412c, 0 LONG //can be ignored
 
 Controls are not working (?)
+
+## WWF Raw
+Controller detection code relies on hardware delays (ie. lines/bits toggling not instantly - check (?))
+
+Use with prefetch0, drc1
+`-Dhelios.md.pad.wwf32x.hack=true`
+
+Enabling prefetch with drc0 breaks it with the message: Controller 1 not found or defective

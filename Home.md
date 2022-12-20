@@ -1,5 +1,7 @@
 # Notes and quirks
 
+v. [f8e4945](https://github.com/fedex81/helios32x/commit/f8e49450bb39629953d5dd5e1f99ad1856cf3b97)
+
 ## Ecco demo
 
 MASTER bios compares the security program stored in the bios vs. the one stored in ROM; in this case they don't match.
@@ -20,3 +22,17 @@ Use with prefetch0, drc1
 `-Dhelios.md.pad.wwf32x.hack=true`
 
 Enabling prefetch with drc0 breaks it with the message: Controller 1 not found or defective
+
+## X-Men prototype
+Uses SCI
+
+Freezes after selecting a level and pressing start, not sure why
+
+## Soulstar X prototype
+Md sprite layer is missing
+
+## Zaxxon Motherbase
+Ingame 3d objects missing
+
+## Nba Jam TE
+Crash before showing the title screen

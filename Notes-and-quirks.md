@@ -1,5 +1,3 @@
-# Notes and quirks
-
 ## Ecco demo
 
 MASTER bios compares the security program stored in the bios vs. the one stored in ROM; in this case they don't match.

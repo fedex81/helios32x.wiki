@@ -1,1 +1,1 @@
-(Notes and quirks.md)
+Welcome to the helios32x wiki!

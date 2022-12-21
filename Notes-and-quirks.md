@@ -6,7 +6,7 @@ Homebrew bioses that skip the security program check work.
 
 Possible sync issue: due to timing with COMM ports the SH2 reset needs to actually stop the SH2s for a while.
 
-##Blackthorne
+## Blackthorne
 Requires proper masking of MD_INT_CTRL register at 0xA15102 as it sets the even byte by mistake (bit#2 = 1); it then reads back the registers expecting it to be zero (interrupt cleared)
 
 ## Fifa 96

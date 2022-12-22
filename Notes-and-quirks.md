@@ -1,13 +1,20 @@
 ## Ecco demo
 
-MASTER bios compares the security program stored in the bios vs. the one stored in ROM; in this case they don't match.
+MASTER bios compares `MARS Initial & Security Program` stored in the bios vs. the one stored in ROM; in this case they don't match.  
 The comparison starts @ 360h bios binary vs 400h cart binary, first diff at position 3a2h bios (436h cart)
-Homebrew bioses that skip the security program check work.
+
+The following instruction is different:  
+`00000436 102D 0001                MOVE.B    $0001(A5),D0		; BIOS rom: TMSS check`  
+`00000436 1015		           MOVE.B    (A5),D0			; Ecco rom: TMSS check - buggy`  
+
+The Ecco demo was likely built with a previous MISP version, the official BIOS rom fixes the issue.  
+Homebrew bioses that skip the security program check will obviously work.
 
 Possible sync issue: due to timing with COMM ports the SH2 reset needs to actually stop the SH2s for a while.
 
 ## Blackthorne
-Requires proper masking of MD_INT_CTRL register at 0xA15102 as it sets the even byte by mistake (bit#2 = 1); it then reads back the registers expecting it to be zero (interrupt cleared)
+Requires proper masking of MD_INT_CTRL register at 0xA15102 as it sets the even byte by mistake (bit#2 = 1);  
+it then reads back the registers expecting it to be zero (interrupt cleared)
 
 ## Fifa 96
 MASTER unexpected reg write, addr: 412c, 0 LONG //can be ignored

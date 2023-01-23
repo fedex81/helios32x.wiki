@@ -23,7 +23,7 @@ MASTER unexpected reg write, addr: 412c, 0 LONG //can be ignored
 Controller detection code relies on hardware delays (ie. lines/bits toggling not instantly - check (?))
 
 ## X-Men prototype
-Uses SCI
+Uses SCI, Sh2 TRAPA
 
 ## Nba Jam TE
-Uses EEPROM 
+Uses EEPROM

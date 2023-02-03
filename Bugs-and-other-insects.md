@@ -1,22 +1,22 @@
-v. [f8e4945](https://github.com/fedex81/helios32x/commit/f8e49450bb39629953d5dd5e1f99ad1856cf3b97)
-
-## Fifa 96
-Controls are not working, fixed 59b51715
-
-## WWF Raw
+#### WWF Raw
 Use with prefetch0, drc1
 `-Dhelios.md.pad.wwf32x.hack=true`
 
 Enabling prefetch with drc0 breaks it with the message: Controller 1 not found or defective
 
-## X-Men prototype
-Freezes after selecting a level and pressing start, fixed 4c022507
-
-## Soulstar X prototype
+#### Soulstar X prototype
 Md sprite layer is missing
 
-## Zaxxon Motherbase
+#### Zaxxon Motherbase
 Ingame 3d objects missing
 
-## Nba Jam TE
-Crash before showing the title screen, fixed 03fe8788
+### Fixed
+
+#### Nba Jam TE
+Crash before showing the title screen, fixed [04468845](https://github.com/fedex81/helios32x/commit/04468845961bf1025892fcba9c07c6566bfeb82f)
+
+#### X-Men prototype
+Freezes after selecting a level and pressing start, fixed [cef7ebce](https://github.com/fedex81/helios32x/commit/cef7ebce78844ecdd123243216a5f36280b36e83)
+
+#### Fifa 96
+Controls are not working, fixed [59b51715](https://github.com/fedex81/helios32x/commit/59b517150e9bbdce54fefb1aada439eb1ef02661)

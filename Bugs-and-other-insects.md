@@ -4,13 +4,13 @@ Use with prefetch0, drc1
 
 Enabling prefetch with drc0 breaks it with the message: Controller 1 not found or defective
 
-#### Soulstar X prototype
-Md sprite layer is missing
-
 #### Zaxxon Motherbase
 Ingame 3d objects missing
 
 ### Fixed
+
+#### Soulstar X prototype
+Md sprite layer is missing, fixed 302da926
 
 #### Nba Jam TE
 Crash before showing the title screen, fixed [04468845](https://github.com/fedex81/helios32x/commit/04468845961bf1025892fcba9c07c6566bfeb82f)

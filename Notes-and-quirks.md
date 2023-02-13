@@ -12,6 +12,15 @@ Homebrew bioses that skip the security program check will obviously work.
 
 Possible sync issue: due to timing with COMM ports the SH2 reset needs to actually stop the SH2s for a while.
 
+## Mars Check Program 02
+The SLAVE SH2 is running some PWM interrupt driven code that attempts to play data starting at ROM address 0x1002C.  
+As the rom is size is 0x10000 (64 KBytes), this is not going to work; most emulators will read a stream of 0xFF, resulting in silence.    
+(what about real HW?)  
+Turns out the available rom is likely to be missing the sound data at the end of the file.  
+The program expects to find raw PCM data in mono @11khz, if we concatenate a suitable WAVE file  
+`cat mars_check02.bin my_wave.wav > mars_check02_play.bin`  
+The resulting rom will now run in most emulators (and real HW I'd imagine) with the addition of background music. 
+
 ## Blackthorne
 Requires proper masking of MD_INT_CTRL register at 0xA15102 as it sets the even byte by mistake (bit#2 = 1);  
 it then reads back the registers expecting it to be zero (interrupt cleared)

@@ -25,6 +25,13 @@ The resulting rom will now run in most emulators (and real HW I'd imagine) with 
 Requires proper masking of MD_INT_CTRL register at 0xA15102 as it sets the even byte by mistake (bit#2 = 1);  
 it then reads back the registers expecting it to be zero (interrupt cleared)
 
+## Devster homebrew MD bios
+There seems to be a bug in the AllBankSet method at the following line:  
+`0x7e07 //moveq #8-1,d7 <- ko`  
+`0x7007 //moveq #8-1,d0 <- ok`  
+The AllBankSet function is supposed to initialize the MD mapper registers ($A130F1 - $A130FF) to some given values.
+However I'haven't seen any sw using that bios function, or loading any data from the vector ROM range 0xD4 <= PC < 0x100.
+
 ## Fifa 96
 MASTER unexpected reg write, addr: 412c, 0 LONG //can be ignored
 

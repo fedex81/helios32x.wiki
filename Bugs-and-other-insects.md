@@ -10,7 +10,7 @@ Ingame 3d objects missing
 ### Fixed
 
 #### Soulstar X prototype
-Md sprite layer is missing, fixed 302da926
+Md sprite layer is missing, fixed [0e3fc205](https://github.com/fedex81/helios32x/commit/0e3fc205662194ea7dc085625ba21ecc3230e07b)
 
 #### Nba Jam TE
 Crash before showing the title screen, fixed [04468845](https://github.com/fedex81/helios32x/commit/04468845961bf1025892fcba9c07c6566bfeb82f)
